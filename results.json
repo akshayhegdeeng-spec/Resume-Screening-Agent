@@ -1,0 +1,221 @@
+[
+  {
+    "filename": "candidate_06_taylor_senior.txt",
+    "rank": 1,
+    "score": 31.7,
+    "skills": [
+      "Python",
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Kafka",
+      "SQS",
+      "PostgreSQL",
+      "REST APIs",
+      "mentoring",
+      "system design"
+    ],
+    "experience_years": 8,
+    "education": "MS Computer Science, Tech Institute",
+    "roles": [
+      "Staff Engineer @ ScaleUp Corp (2017-Present)"
+    ],
+    "red_flags": [],
+    "confidence": "High",
+    "reasoning": "Exceeds every core requirement and covers all 'nice to have' items (Kubernetes, Kafka, mentoring). Likely over-qualified for a mid-level role -- worth confirming they're open to the seniority/scope of this position."
+  },
+  {
+    "filename": "candidate_05_morgan_gap.txt",
+    "rank": 2,
+    "score": 30.3,
+    "skills": [
+      "Python",
+      "AWS",
+      "SQL",
+      "Docker",
+      "REST APIs"
+    ],
+    "experience_years": 4,
+    "education": "BS Computer Science, Riverdale University",
+    "roles": [
+      "Backend Engineer @ CloudNine Systems (2024-Present)",
+      "Software Engineer @ InitTech (2018-2021)"
+    ],
+    "red_flags": [
+      "Unexplained gap between June 2021 and Jan 2024 (~2.5 years) with no role listed"
+    ],
+    "confidence": "Medium (score solid, but red flag warrants a direct question)",
+    "reasoning": "Strong technical overlap with the JD (Python, AWS, SQL, Docker all present). The ~2.5 year unexplained gap between roles should be addressed directly in a screening call rather than assumed."
+  },
+  {
+    "filename": "candidate_03_jordan_lee.docx",
+    "rank": 3,
+    "score": 28.8,
+    "skills": [
+      "Python",
+      "AWS",
+      "SQL",
+      "REST APIs",
+      "Docker"
+    ],
+    "experience_years": 4,
+    "education": "BS Computer Science, State University",
+    "roles": [
+      "Backend Engineer"
+    ],
+    "red_flags": [],
+    "confidence": "High",
+    "reasoning": "Clean match on all required skills with 4 years experience meeting the 3+ requirement. No red flags detected. Solid shortlist candidate."
+  },
+  {
+    "filename": "candidate_08_riley_pdf.pdf",
+    "rank": 4,
+    "score": 26.6,
+    "skills": [
+      "Python",
+      "AWS",
+      "SQL",
+      "PostgreSQL",
+      "REST APIs",
+      "Docker"
+    ],
+    "experience_years": 3,
+    "education": "BS Computer Science, Lakeside University",
+    "roles": [
+      "Backend Engineer @ Fintech Solutions (2022-Present)"
+    ],
+    "red_flags": [],
+    "confidence": "High",
+    "reasoning": "Meets the 3-year minimum exactly with hands-on PostgreSQL and AWS RDS experience directly relevant to the role. Fintech background is a plus for a data-sensitive backend role."
+  },
+  {
+    "filename": "candidate_01_alex_strong.txt",
+    "rank": 5,
+    "score": 22.7,
+    "skills": [
+      "Python",
+      "AWS",
+      "SQL",
+      "PostgreSQL",
+      "REST API design",
+      "Docker",
+      "Flask",
+      "Git",
+      "CI/CD"
+    ],
+    "experience_years": 6,
+    "education": "BS Computer Science, Northview University",
+    "roles": [
+      "Backend Engineer @ DataFlow Inc (2021-Present)",
+      "Junior Developer @ StartupCo (2019-2021)"
+    ],
+    "red_flags": [],
+    "confidence": "High",
+    "reasoning": "Very strong match: hits every required skill plus CI/CD experience not explicitly asked for. Career progression from junior to backend engineer shows growth trajectory."
+  },
+  {
+    "filename": "candidate_09_devon_cloud.txt",
+    "rank": 6,
+    "score": 22.0,
+    "skills": [
+      "Python",
+      "AWS",
+      "DynamoDB",
+      "SQL",
+      "Docker",
+      "REST APIs"
+    ],
+    "experience_years": 4,
+    "education": "BS Software Engineering, Metro University",
+    "roles": [
+      "Backend Developer @ NimbusTech (2021-Present)"
+    ],
+    "red_flags": [],
+    "confidence": "High",
+    "reasoning": "Strong AWS-native background (Lambda, API Gateway, DynamoDB) though the JD asks for PostgreSQL specifically and this candidate's SQL experience is on Aurora, not traditional PostgreSQL -- likely a non-issue but worth a quick check."
+  },
+  {
+    "filename": "candidate_07_jamie_junior.txt",
+    "rank": 7,
+    "score": 18.1,
+    "skills": [
+      "Python",
+      "SQL",
+      "HTML",
+      "CSS",
+      "Git"
+    ],
+    "experience_years": 0.25,
+    "education": "BS Computer Science, City College (2024, recent graduate)",
+    "roles": [
+      "Software Engineering Intern @ TechStart (Summer 2024)"
+    ],
+    "red_flags": [
+      "No professional experience beyond a 3-month internship; JD asks for 3+ years"
+    ],
+    "confidence": "Low (score reflects real skill overlap but experience requirement is not met)",
+    "reasoning": "Has the right foundational skills (Python, SQL) but is far short of the 3+ years of professional experience required. Better suited to a junior/entry-level req than this mid-level role."
+  },
+  {
+    "filename": "candidate_02_sam_medium.txt",
+    "rank": 8,
+    "score": 10.7,
+    "skills": [
+      "Python",
+      "Django",
+      "React",
+      "JavaScript",
+      "MySQL",
+      "Git"
+    ],
+    "experience_years": 2.5,
+    "education": "BS Information Technology, Coastal State College",
+    "roles": [
+      "Full Stack Developer @ WebWorks (2022-Present)"
+    ],
+    "red_flags": [],
+    "confidence": "Medium",
+    "reasoning": "Python and SQL background is relevant but experience is full-stack rather than backend-focused, on MySQL rather than PostgreSQL, and total experience (2.5 yrs) is slightly under the 3-year requirement."
+  },
+  {
+    "filename": "candidate_10_casey_nonbackend.txt",
+    "rank": 9,
+    "score": 7.0,
+    "skills": [
+      "SQL",
+      "Excel",
+      "Tableau",
+      "Python (pandas)",
+      "data visualization"
+    ],
+    "experience_years": 5,
+    "education": "BS Statistics, Hillcrest University",
+    "roles": [
+      "Data Analyst @ RetailCo (2020-Present)"
+    ],
+    "red_flags": [],
+    "confidence": "Low (wrong role type despite tenure)",
+    "reasoning": "Solid SQL and Python experience but entirely in a data analysis context, not backend/API engineering. No REST API, AWS, or backend framework experience listed. Not a fit for this specific req."
+  },
+  {
+    "filename": "candidate_04_priya_weak.txt",
+    "rank": 10,
+    "score": 5.5,
+    "skills": [
+      "Photoshop",
+      "Illustrator",
+      "InDesign",
+      "Branding",
+      "Typography",
+      "Figma"
+    ],
+    "experience_years": 7,
+    "education": "BFA Graphic Design, Art Institute",
+    "roles": [
+      "Senior Graphic Designer @ BrandStudio (2019-Present)"
+    ],
+    "red_flags": [],
+    "confidence": "Low (score correctly reflects a domain mismatch)",
+    "reasoning": "No overlap with backend engineering requirements -- this is a graphic design background. Correctly ranked last; not a fit for this role regardless of years of experience."
+  }
+]
